@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from "react";
-import "./pages.css";
-
+import "./Pages.css";
+import Api from "../../Api";
 function Info() {
 
   const [info, setInfo] = useState([]);
@@ -10,7 +10,7 @@ function Info() {
 
   useEffect(() => {
 
-    fetch("http://localhost:8001/api/")
+    fetch(Api)
 
       .then((response) => {
         if (!response.ok) {

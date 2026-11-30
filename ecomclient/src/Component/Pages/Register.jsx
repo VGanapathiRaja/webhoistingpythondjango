@@ -32,7 +32,7 @@ function Register() {
     setListError("");
 
     try {
-      const response = await Api.get("registerdata/");
+      const response = await Api.get("registerdata");
       setUserdata(response.data);
     } catch (error) {
       setListError("Unable to load registered users.");
